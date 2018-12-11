@@ -1,15 +1,15 @@
-Edit Watch Rename Delete History
-Project Definition
-The core goal of the EmoSonics ISY project, was to develop an app for android devices to aid autistic children in expressing and understanding emotions, ideally in the form of an interactive game. Multiple different approaches to fulfill the project goal were discussed, from a communication aid, to a quiz style or a role-playing game. In the end, it was decided to combine a communication tool and a game in one app, to enable the children to both express and learn to understand emotions.
+h1. Project Definition
+
+The core goal of the EmoSonics ISY project, was to develop an app for android devices to aid autistic children in expressing and understanding emotions, ideally in the form of an interactive game. Multiple different approaches to fulfill the project goal were discussed, from a communication aid, to a quiz style or a role-playing game. In the end, it was decided to combine a communication tool and a game in one app, to enable the children to both express and learn to understand emotions. 
 
 The communication tool was chosen to take the form of a wheel, alike to the circumplex model of affect by Russel. In previous research, prototype sounds for each of the main emotions were empirically constructed. By using kernel regression with the coordinates from the circular circumplex space, it is then possible to generate morphed sounds, representing a mixture between multiple emotions. By this, children are able to finely express their emotions in a continuous space.
 
 To keep an intuitive connection between the game and communication tool, the game was also built on the basis of the circumplex model. The essence of the game is a simple multiple choice format. At the beginning of every round, a random sample sound from the circumplex model is played. On the screen, a target with the same dimensions as the communication wheel is displayed. Multiple balloons are placed on the target, with the center of one balloon seated at the coordinates on the target which were used to produce the sample sound. A player is then able to shoot a dart at the board, with the goal of hitting the correct balloon. This on the one hand, allows for simple, quick and interactive gameplay and on the other, teaches a player to identify emotional sounds.
 
-Edit
-Project Workflow
+h1. Project Workflow
+
 Due to the extent of the project, it was decided to divide the workflow into four main sections: the sound engine (for morphing between emotional sound prototypes), the general app and infrastructure, the communication wheel and the game. The different sections were divided among all group members, to allow parallelization of the work. Julian was to focus on the sound engine and after finishing this, to help Narmada in developing the game. Husam and Ferdinand were to concentrate together on both the app infrastructure and communication wheel. A weekly team meeting was held to discuss difficulties and inform everyone of the progress made in the previous week. On top of this, a weekly meeting was also held with the supervisors to obtain feedback and keep the supervisors informed.
 
-Edit
-Project Development
-After initial prototyping of the game and app, the development phase started on the respective platforms. Initially, the challenge was to integrate Pure Data (sound engine) as well as Unity (game) into Android Studio and subsequently the Android platform. Minor success was achieved in both regards, but extensive drawbacks and potential future problems led the team to the decision to transition the entire app to Unity. After another short phase of platform integration, development was finally started. Meanwhile, game development was making substantial progress, encompassing realistic 3D trajectories of the darts and simplistic collision detection for the balloons.
+h1. Project Development
+
+After initial prototyping of the game and app, the development phase started on the respective platforms. Initially, the challenge was to integrate Pure Data (sound engine) as well as Unity (game) into Android Studio and subsequently the Android platform. Minor success was achieved in both regards, but extensive drawbacks and potential future problems led the team to the decision to transition the entire app to Unity. After another short phase of platform integration, development was finally started. Meanwhile, game development was making substantial progress, encompassing realistic 3D trajectories of the darts and simplistic collision detection for the balloons.s.
